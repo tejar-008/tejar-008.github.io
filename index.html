@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teja Reddy Muvva — Software Engineer</title>
+  <meta name="description" content="Teja Reddy Muvva, software engineer in Bengaluru. Python, Django, C# .NET and React. Also into photography and drones." />
+  <meta property="og:title" content="Teja Reddy Muvva" />
+  <meta property="og:description" content="Software engineer · Photographer · Bengaluru" />
+  <meta name="theme-color" content="#0d0911" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d0911'/><text x='50' y='68' font-family='Arial Narrow,Arial' font-weight='700' font-size='50' text-anchor='middle' fill='%23ece8f0'>TR</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- Top-right quick links -->
+  <header class="topbar">
+    <a href="index.html" class="logo">TRM</a>
+    <div class="top-links">
+      <a href="mailto:tejar008@gmail.com">Mail</a>
+      <a href="https://www.linkedin.com/in/tejareddymuvva/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/tejar-008" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.instagram.com/teja.muvva/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <button class="menu-btn" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <!-- Fixed side navigation -->
+  <nav class="side-nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#photography">Photography</a>
+    <a href="#contact">Contact</a>
+    <a href="journey.html" class="nav-journey">My Journey →</a>
+  </nav>
+
+  <main>
+    <!-- HERO: full-bleed portrait, giant name. On scroll the photo zooms and darkens. -->
+    <section class="hero" data-scroll="hero">
+      <div class="hero-media"><img src="https://picsum.photos/seed/teja-portrait-main/1800/1100" onerror="this.onerror=null;this.src='images/portrait-main.svg'" alt="Portrait of Teja Reddy Muvva" /></div>
+      <div class="hero-shade"></div>
+      <h1 class="hero-name">
+        <span class="mask"><span>Teja Reddy</span></span>
+        <span class="mask"><span>Muvva</span></span>
+      </h1>
+      <p class="hero-role mask"><span>Software Engineer · Photographer · Bengaluru</span></p>
+    </section>
+
+    <!-- ABOUT: alternating photo / story rows -->
+    <section class="section about" id="about">
+      <div class="container">
+        <p class="label reveal">About Teja</p>
+
+        <div class="story">
+          <figure class="story-img reveal"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-about-1/1200/900" onerror="this.onerror=null;this.src='images/about-1.svg'" alt="Teja at work" /></div><figcaption>At the desk · Bengaluru / IN</figcaption></figure>
+          <div class="story-text reveal"><p>I'm a software engineer with more than seven years of building for the web. I studied Electronics &amp; Communication Engineering, and my curiosity about how things work led me from circuits to code.</p></div>
+        </div>
+
+        <blockquote class="statement reveal-words">
+          "Seven years of turning <u>messy legacy code</u> into software people actually enjoy using."
+        </blockquote>
+
+        <div class="story reverse">
+          <figure class="story-img reveal"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-about-2/1200/900" onerror="this.onerror=null;this.src='images/about-2.svg'" alt="Teja with his camera" /></div><figcaption>Somewhere in the Western Ghats</figcaption></figure>
+          <div class="story-text reveal"><p>I started out with Python and Django, writing scrapers and automation. Then I spent years extending large C# .NET systems, and now I'm building interfaces in React. When I'm not coding, I'm out with a camera or a drone.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills alt" id="skills">
+      <div class="container">
+        <p class="label reveal">Expertise</p>
+        <h2 class="big-title reveal">Skills</h2>
+        <ul class="skill-list">
+          <li class="reveal">Python &amp; Django</li>
+          <li class="reveal">C# &amp; .NET</li>
+          <li class="reveal">React &amp; JavaScript</li>
+          <li class="reveal">Web Scraping (Scrapy)</li>
+          <li class="reveal">Test Automation (Selenium)</li>
+          <li class="reveal">SQL &amp; Databases</li>
+          <li class="reveal">Legacy Code Modernisation</li>
+          <li class="reveal">Photography &amp; Drone</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="container">
+        <p class="label reveal">Career</p>
+        <h2 class="big-title reveal">Work<br />Experience</h2>
+        <div class="rows">
+          <article class="row reveal">
+            <div><h3>Software Engineer</h3><p class="org">Riktam</p><p class="place">Bengaluru, IN</p></div>
+            <p class="dates">Aug 2021 — Present</p>
+            <div><p>Build enhancements and new features in large C# .NET codebases and create new front-ends in React.</p>
+              <div class="tags"><span>C#</span><span>.NET</span><span>React</span><span>SQL</span></div></div>
+          </article>
+          <article class="row reveal">
+            <div><h3>Software Engineer</h3><p class="org">MicroPyramid</p><p class="place">Hyderabad, IN</p></div>
+            <p class="dates">Jul 2018 — Aug 2021</p>
+            <div><p>My first job. Built Django web apps, Selenium automation and large-scale Scrapy crawlers.</p>
+              <div class="tags"><span>Python</span><span>Django</span><span>Scrapy</span><span>Selenium</span></div></div>
+          </article>
+        </div>
+        <a href="journey.html" class="text-link reveal">See my full journey →</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS: list rows -->
+    <section class="section projects alt" id="projects">
+      <div class="container">
+        <p class="label reveal">Selected work</p>
+        <h2 class="big-title reveal">Projects</h2>
+        <div class="list">
+          <a class="list-item reveal" href="#"><div><h3>Project one</h3><p class="sub">Short description · React, .NET</p></div><span class="year">2026</span></a>
+          <a class="list-item reveal" href="#"><div><h3>Project two</h3><p class="sub">Short description · Python, Scrapy</p></div><span class="year">2020</span></a>
+          <a class="list-item reveal" href="#"><div><h3>Project three</h3><p class="sub">Short description · Django, Selenium</p></div><span class="year">2019</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOGRAPHY: pinned horizontal scroll -->
+    <section class="hscroll" id="photography" data-scroll="hscroll">
+      <div class="sticky">
+        <div class="container hs-head">
+          <p class="label">Through my lens</p>
+          <h2 class="big-title">Photography</h2>
+          <p class="gear">Sony mirrorless · DJI Air 3 · Insta360</p>
+        </div>
+        <div class="hs-track">
+          <figure class="shot"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-1/1200/900" onerror="this.onerror=null;this.src='images/gallery/photo-1.svg'" alt="Photo 1" /></div><figcaption>Chikmagalur / IN</figcaption></figure>
+          <figure class="shot tall"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-2/700/950" onerror="this.onerror=null;this.src='images/gallery/photo-2.svg'" alt="Photo 2" /></div><figcaption>Manikya Dhara · from the drone</figcaption></figure>
+          <figure class="shot"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-3/1200/900" onerror="this.onerror=null;this.src='images/gallery/photo-3.svg'" alt="Photo 3" /></div><figcaption>Goa / IN</figcaption></figure>
+          <figure class="shot tall"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-4/700/950" onerror="this.onerror=null;this.src='images/gallery/photo-4.svg'" alt="Photo 4" /></div><figcaption>Bengaluru nights</figcaption></figure>
+          <figure class="shot"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-5/1200/900" onerror="this.onerror=null;this.src='images/gallery/photo-5.svg'" alt="Photo 5" /></div><figcaption>Hyderabad / IN</figcaption></figure>
+          <figure class="shot tall"><div class="img-wrap"><img src="https://picsum.photos/seed/teja-photo-6/700/950" onerror="this.onerror=null;this.src='images/gallery/photo-6.svg'" alt="Photo 6" /></div><figcaption>Your caption</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + SOCIALS -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="label reveal">Get in touch</p>
+        <h2 class="big-title reveal">Let's talk</h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <a class="email" href="mailto:tejar008@gmail.com">tejar008@gmail.com</a>
+            <ul class="socials">
+              <li><a href="https://www.linkedin.com/in/tejareddymuvva/" target="_blank" rel="noopener"><span>LinkedIn</span><em>/in/tejareddymuvva</em></a></li>
+              <li><a href="https://github.com/tejar-008" target="_blank" rel="noopener"><span>GitHub</span><em>@tejar-008</em></a></li>
+              <li><a href="https://www.instagram.com/teja.muvva/" target="_blank" rel="noopener"><span>Instagram</span><em>@teja.muvva</em></a></li>
+              <li><a href="https://www.youtube.com/@tejareddymuvva5862" target="_blank" rel="noopener"><span>YouTube</span><em>@tejareddymuvva5862</em></a></li>
+              <li><a href="https://www.facebook.com/tejar008/" target="_blank" rel="noopener"><span>Facebook</span><em>/tejar008</em></a></li>
+              <li><a href="tel:+918639116647"><span>Phone</span><em>+91 86391 16647</em></a></li>
+              <li><a href="mailto:tejareddymuvva295@gmail.com"><span>Alt. email</span><em>tejareddymuvva295@gmail.com</em></a></li>
+            </ul>
+          </div>
+          <form class="contact-form reveal" id="contact-form">
+            <label><span>Name</span><input type="text" name="name" required autocomplete="name" /></label>
+            <label><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+            <label><span>Message</span><textarea name="message" rows="4" required></textarea></label>
+            <button type="submit" class="btn">Send message</button>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Teja Reddy Muvva</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
